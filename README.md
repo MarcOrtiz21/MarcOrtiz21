@@ -12,9 +12,14 @@ I'm Marc, an Industrial Engineering student at [UPC–ESEIAAT](https://eseiaat.u
 
 I enjoy building practical applications that connect data, software and real-world systems, from native desktop tools and hardware monitoring to analytical platforms and probabilistic modelling.
 
-Currently building utility-focused tools such as [NEXUS Workstation](https://github.com/MarcOrtiz21/NEXUS) and [MTelemetry](https://github.com/MarcOrtiz21/MTelemetry), while contributing to open-source projects like [Google's OSV-Scalibr](https://github.com/google/osv-scalibr).
-
 > Spanish & Catalan (native) · English (B2) · French (A2)
+
+## Selected Projects
+
+- **[MarkDown-EV](https://github.com/MarcOrtiz21/MarkDown-EV)**: A native macOS Markdown editor built with SwiftUI, AppKit and WebKit. It pairs a synchronised live preview with KaTeX and Mermaid support and HTML and PDF export.
+- **[NEXUS Workstation](https://github.com/MarcOrtiz21/NEXUS)**: A financial analysis workstation. I built the Python pipelines for API data ingestion and normalisation and designed the analysis algorithms.
+- **[MTelemetry](https://github.com/MarcOrtiz21/MTelemetry)**: A Swift utility that monitors Mac hardware sensors in real time and records readings to CSV.
+- **[OSV-Scalibr proposal](https://github.com/google/osv-scalibr/issues/2131)**: I proposed an extractor for container image references in `devcontainer.json` for Google's open-source scanner.
 
 ## Technical Skills
 
